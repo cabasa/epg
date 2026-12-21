@@ -44,7 +44,6 @@
   <channel update="i" site="dagenstv.com" site_id="tv12" xmltv_id="TV12 HD SE">TV12 HD SE</channel>
   <channel update="i" site="dagenstv.com" site_id="tv12" xmltv_id="TV12 FHD SE">TV12 FHD SE</channel>
   <channel update="i" site="dagenstv.com" site_id="travel-channel" xmltv_id="Travel Channel HD SE">Travel Channel HD SE</channel>
-  <channel update="i" site="dagenstv.com" site_id="tlc-hd" xmltv_id="tlc.se">TLC FHD SE</channel>
   <channel update="i" site="dagenstv.com" site_id="godare" xmltv_id="godare.se">Köket FHD SE</channel>
   <channel update="i" site="dagenstv.com" site_id="tv4-guld" xmltv_id="TV4 Guld SE">TV4 Guld SE</channel>
   <channel update="i" site="dagenstv.com" site_id="discovery-science" xmltv_id="Discovery Science FHD SE">Discovery Science FHD SE</channel>
@@ -57,7 +56,7 @@
   <channel update="i" site="dagenstv.com" site_id="al-jazeera-eng" xmltv_id="Al Jazeera FHD SE">Al Jazeera FHD SE</channel>
   <channel update="i" site="dagenstv.com" site_id="eurosport-1" xmltv_id="Eurosport 1 FHD SE">Eurosport 1 FHD SE</channel>
   <channel update="i" site="dagenstv.com" site_id="eurosport-2" xmltv_id="Eurosport 2 FHD SE">Eurosport 2 FHD SE</channel>
-  <channel update="i" site="dagenstv.com" site_id="v-sport-motor-hd" xmltv_id="viasatmotor.se">V Sport Motor FHD SE</channel>
+  <channel update="i" site="dagenstv.com" site_id="v-sport-motor" xmltv_id="viasatmotor.se">V Sport Motor FHD SE</channel>
   
   <channel update="i" site="dagenstv.com" site_id="tv4-hockey" xmltv_id="TV4 Hockey FHD SE">TV4 Hockey FHD SE</channel>
 <channel update="i" site="dagenstv.com" site_id="tv4-sportkanalen" xmltv_id="TV4 Sportkanalen FHD SE">TV4 Sportkanalen FHD SE</channel>
@@ -83,6 +82,10 @@
   <channel update="i" site="virginmedia.com" site_id="195" xmltv_id="True Crime Network UK">True Crime Network UK</channel>
   <channel update="i" site="virginmedia.com" site_id="2083" xmltv_id="Sky Crime FHD UK">Sky Crime FHD UK</channel>
   <channel update="i" site="freeview.com.au" site_id="1010:0231:0231##ABC.png" xmltv_id="abcmelbourne.au">ABC Melbourne HD AU</channel>
+  <channel update="i" site="freeview.com.au" site_id="1012:0430:0433##9Life.png" xmltv_id="9lifemelbourne.au">9Life Melbourne HD AU</channel>
+  <channel update="i" site="freeview.com.au" site_id="1012:0430:0433##9Life.png" xmltv_id="9life.au">9 LIFE HD AU</channel>
+  <channel update="i" site="freeview.com.au" site_id="1012:0430:0431##9HD.png" xmltv_id="channel9melbourne.au">Channel 9 Melbourne HD AU</channel>
+  <channel update="i" site="freeview.com.au" site_id="3202:0300:0301##SBS.png" xmltv_id="sbsmelbourne.au">SBS Melbourne AU</channel>
   <channel update="i" site="freeview.com.au" site_id="1010:0221:0220##ABCNews.png" xmltv_id="ABC News AU">ABC News AU</channel>
   <channel update="i" site="virginmedia.com" site_id="1771" xmltv_id="Sky Sports F1 HD UK">Sky Sports F1 HD UK</channel>
   <channel update="i" site="virginmedia.com" site_id="1771" xmltv_id="Sky Sports F1 FHD UK">Sky Sports F1 FHD UK</channel>
